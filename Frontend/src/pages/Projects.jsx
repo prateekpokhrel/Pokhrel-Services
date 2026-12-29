@@ -112,7 +112,7 @@ const projects = [
   category: 'Research Projects',
   title: 'AI-Powered Predictive Self-Healing Mobile Ad Hoc Network',
   desc: 'Developed an AI-powered self-healing MANET framework that predicts network failures, detects and classifies faults, evaluates node recoverability, and autonomously executes recovery actions such as intelligent rerouting, node isolation, and service restoration to improve network reliability and resilience.',
-  tags: ['Java 21', 'Spring Boot', 'Python', 'Machine Learning', 'XGBoost', 'LSTM', 'React', 'PostgreSQL', 'REST API', 'WebSocket'],
+  tags: ['Java 21', 'Spring Boot', 'Python', 'Machine Learning', 'XGBoost', 'LSTM', 'React', 'PostgreSQL', 'REST API', 'WebSocket', 'Research Projects'],
   status: 'Completed',
   year: '2026',
   link: 'https://github.com/prateekpokhrel/Network-Heal'
