@@ -105,7 +105,39 @@ const projects = [
     status: 'Completed',
     year: '2024',
     link: 'https://my-recipes-pi.vercel.app/'
-  }
+  },
+
+ {
+  num: '11',
+  category: 'Research Projects',
+  title: 'AI-Powered Predictive Self-Healing Mobile Ad Hoc Network',
+  desc: 'Developed an AI-powered self-healing MANET framework that predicts network failures, detects and classifies faults, evaluates node recoverability, and autonomously executes recovery actions such as intelligent rerouting, node isolation, and service restoration to improve network reliability and resilience.',
+  tags: ['Java 21', 'Spring Boot', 'Python', 'Machine Learning', 'XGBoost', 'LSTM', 'React', 'PostgreSQL', 'REST API', 'WebSocket'],
+  status: 'Completed',
+  year: '2026',
+  link: 'https://github.com/prateekpokhrel/Network-Heal'
+},
+{
+  num: '12',
+  category: 'Freelancing',
+  title: 'KothaSathi - Smart Room Rental Platform',
+  desc: 'Developed a modern room rental platform that connects property owners with prospective tenants through an intuitive listing and discovery experience. Implemented secure user authentication, property listing management, advanced search and filtering, favorites, and user reviews to simplify room discovery and improve transparency in the rental process.',
+  tags: ['Javascript', 'React', 'Tailwind CSS'],
+  status: 'Completed',
+  year: '2026',
+  link: 'https://github.com/prateekpokhrel/Kotha-Sathi'
+},
+{
+  num: '13',
+  category: 'Freelancing',
+  title: 'Bhattarai Trading - Building Materials & Furniture Supply E-commerce Platform',
+  desc: 'Designed and developed a modern, responsive e-commerce website for Bhattarai Trading Pvt. Ltd., Butwal, Nepal, a building materials supplier. Implemented product catalogues, categorized product collections, product discovery, company information, multilingual navigation, direct WhatsApp and contact integration, and an admin dashboard to streamline product management and customer inquiries.',
+  tags: ['JavaScript', 'React', 'Tailwind CSS', 'Responsive UI', 'Admin Dashboard', 'WhatsApp Integration'],
+  status: 'Completed',
+  year: '2026',
+  link: 'https://bhattaraitrading.vercel.app/'
+}
+
 
 ]
 
@@ -152,7 +184,7 @@ export default function Projects() {
 
       {/* ── Filter chips ── */}
       <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8, marginBottom: 36 }}>
-        {['All', 'Java', 'React', 'Spring Boot', 'AI/ML', 'Python', 'MongoDB'].map(tag => (
+        {['All', 'Java', 'React', 'Spring Boot', 'AI/ML', 'Python', 'MongoDB', 'Research Projects', 'Freelancing'].map(tag => (
           <button
             key={tag}
             onClick={() => setActive(tag)}
