@@ -101,7 +101,7 @@ const projects = [
     category: 'Web Platform',
     title: 'MyRecipes - Recipe Recommender Platform',
     desc: 'Interactive recipe discovery platform allowing users to explore, save, and share cooking recipes. Features search filtering, personalized recipe collections, and a clean responsive UI.',
-    tags: ['React', 'JavaScript','MongoDB'],
+    tags: ['React', 'JavaScript','MongoDB', 'Freelancing'],
     status: 'Completed',
     year: '2024',
     link: 'https://my-recipes-pi.vercel.app/'
@@ -122,7 +122,7 @@ const projects = [
   category: 'Freelancing',
   title: 'KothaSathi - Smart Room Rental Platform',
   desc: 'Developed a modern room rental platform that connects property owners with prospective tenants through an intuitive listing and discovery experience. Implemented secure user authentication, property listing management, advanced search and filtering, favorites, and user reviews to simplify room discovery and improve transparency in the rental process.',
-  tags: ['Javascript', 'React', 'Tailwind CSS'],
+  tags: ['JavaScript', 'React', 'Tailwind CSS', 'Freelancing'],
   status: 'Completed',
   year: '2026',
   link: 'https://github.com/prateekpokhrel/Kotha-Sathi'
@@ -132,7 +132,7 @@ const projects = [
   category: 'Freelancing',
   title: 'Bhattarai Trading - Building Materials & Furniture Supply E-commerce Platform',
   desc: 'Designed and developed a modern, responsive e-commerce website for Bhattarai Trading Pvt. Ltd., Butwal, Nepal, a building materials supplier. Implemented product catalogues, categorized product collections, product discovery, company information, multilingual navigation, direct WhatsApp and contact integration, and an admin dashboard to streamline product management and customer inquiries.',
-  tags: ['JavaScript', 'React', 'Tailwind CSS', 'Responsive UI', 'Admin Dashboard', 'WhatsApp Integration'],
+  tags: ['JavaScript', 'React', 'Tailwind CSS', 'Responsive UI', 'Freelancing', 'Admin Dashboard', 'WhatsApp Integration'],
   status: 'Completed',
   year: '2026',
   link: 'https://bhattaraitrading.vercel.app/'
